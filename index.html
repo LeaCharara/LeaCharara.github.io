@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Léa Charara — Lead Backend Software Engineer</title>
+  <meta name="description" content="Portfolio of Léa Charara, Lead Backend Software Engineer based in Montréal. 5+ years designing and scaling multi-tenant backend platforms, AI pipelines, and cloud infrastructure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace'>LC</text></svg>" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__brand">LC<span>.</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__glow"></div>
+      <div class="container hero__inner reveal">
+        <p class="hero__eyebrow">Montréal, Quebec, Canada</p>
+        <h1 class="hero__name">Léa Charara</h1>
+        <h2 class="hero__role">
+          <span class="accent">Lead Backend</span> Software Engineer
+        </h2>
+        <p class="hero__tagline">
+          I architect and scale multi-tenant backend platforms, build AI-assisted
+          automation, and lead Agile delivery — turning complex client requirements
+          into reliable, high-performance infrastructure.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__value"><span class="stat__num" data-count="5">0</span><span class="stat__plus">+</span></span><span class="stat__label">Years experience</span></div>
+          <div class="stat"><span class="stat__value"><span class="stat__num" data-count="10">0</span><span class="stat__plus">+</span></span><span class="stat__label">Concurrent client platforms</span></div>
+          <div class="stat"><span class="stat__value"><span class="stat__num" data-count="70">0</span><span class="stat__plus">%</span></span><span class="stat__label">Productivity gains</span></div>
+          <div class="stat"><span class="stat__value"><span class="stat__num" data-count="4">0</span><span class="stat__plus"></span></span><span class="stat__label">Languages spoken</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__label reveal">01 — About</p>
+        <div class="about">
+          <div class="about__text reveal">
+            <h2 class="section__title">Backend engineering with a leadership edge.</h2>
+            <p>
+              I'm a Lead Backend Software Engineer with 5+ years in backend development,
+              Agile project leadership, and database optimization. I've delivered
+              <strong>+70% team productivity</strong> through automation and system redesign,
+              including a real-time content recommendation algorithm.
+            </p>
+            <p>
+              I build the foundations other teams build on — an internal backend framework
+              adopted company-wide, multi-tenant platforms serving 10+ concurrent client
+              projects, AI and transcription pipelines, and financial trading integrations.
+              I own delivery end-to-end, from schema design to on-call production support.
+            </p>
+            <div class="about__langs">
+              <span class="chip">🇫🇷 French · Fluent</span>
+              <span class="chip">🇬🇧 English · Fluent</span>
+              <span class="chip">🇱🇧 Arabic · Native</span>
+              <span class="chip">🇰🇷 Korean · Beginner</span>
+            </div>
+          </div>
+          <aside class="about__edu reveal">
+            <h3>Education</h3>
+            <div class="edu">
+              <p class="edu__degree">Master's in Software Engineering</p>
+              <p class="edu__school">École de Technologie Supérieure · Montréal</p>
+              <p class="edu__year">2022</p>
+            </div>
+            <div class="edu">
+              <p class="edu__degree">Bachelor's in Computer Science</p>
+              <p class="edu__school">Université Saint Joseph · Beirut</p>
+              <p class="edu__year">2020</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section__label reveal">02 — Experience</p>
+        <h2 class="section__title reveal">Where I've made an impact.</h2>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job__meta">
+              <span class="job__period">2021 — Present</span>
+              <span class="job__company">Hubelia · Montréal</span>
+            </div>
+            <div class="job__body">
+              <h3 class="job__title">Lead Backend Engineer</h3>
+              <ul>
+                <li>Architected multi-tenant backend platforms serving <strong>10+ concurrent client projects</strong> — e-commerce, fleet management, trading, billing, and voice AI — standardizing patterns to accelerate delivery.</li>
+                <li>Built and maintained an internal backend framework (ElysiaJS fork on Bun, Drizzle ORM, row-level security, Ory Kratos auth), adopted as the company-wide template.</li>
+                <li>Increased client team productivity by <strong>70%</strong> through a real-time content recommendation algorithm.</li>
+                <li>Designed SQL/NoSQL databases and migration pipelines consolidating data into PostgreSQL, improving query performance by up to <strong>40%</strong>.</li>
+                <li>Led backend automation agents using Claude-assisted development, reducing development time by <strong>30%</strong>; established CI/CD (N8N, GitHub Actions) cutting manual deployment effort by <strong>50%</strong>.</li>
+                <li>Integrated AI transcription &amp; summarization (faster-whisper, privacy-respecting LLMs, PII obfuscation) for regulated client data.</li>
+                <li>Built futures trading integrations over the CQG FIX protocol, with bracket order management and per-user strategy allocation.</li>
+                <li>Deployed and scaled on Kubernetes with an OpenTelemetry observability stack; served on-call, mentored developers, and acted as Scrum Master.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta">
+              <span class="job__period">2023 — Present</span>
+              <span class="job__company">Hubelia · Montréal</span>
+            </div>
+            <div class="job__body">
+              <h3 class="job__title">Project Manager</h3>
+              <ul>
+                <li>Planned and coordinated Agile cycles — sprint management, backlog prioritization, and resource allocation.</li>
+                <li>Built dashboards for real-time project tracking, improving transparency with stakeholders.</li>
+                <li>Led client communications to align technical priorities with business goals and release strategies.</li>
+                <li>Bridged client requirements and backend implementation by leveraging deep technical expertise.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta">
+              <span class="job__period">Summer 2020</span>
+              <span class="job__company">Apps2You · Beirut</span>
+            </div>
+            <div class="job__body">
+              <h3 class="job__title">Software &amp; Mobile App Developer (Intern)</h3>
+              <ul>
+                <li>Developed a chatbot for iOS, Android, and web applications.</li>
+                <li>Researched libraries and wrote developer documentation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta">
+              <span class="job__period">Summer 2019</span>
+              <span class="job__company">Université Saint Joseph · Beirut</span>
+            </div>
+            <div class="job__body">
+              <h3 class="job__title">Software Developer (Intern)</h3>
+              <ul>
+                <li>Built a drone-based parking analysis tool in Python.</li>
+                <li>Assigned team tasks and researched programming language trade-offs.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section__label reveal">03 — Projects</p>
+        <h2 class="section__title reveal">Selected work &amp; systems.</h2>
+        <div class="projects">
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">🧱</span>
+              <h3>Internal Backend Framework</h3>
+            </div>
+            <p>An ElysiaJS fork on the Bun runtime with Drizzle ORM, row-level security, and Ory Kratos session/bearer auth — adopted as the company-wide template for new services.</p>
+            <ul class="card__tags"><li>Bun</li><li>ElysiaJS</li><li>Drizzle</li><li>Ory Kratos</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">⚡</span>
+              <h3>Real-Time Recommendation Engine</h3>
+            </div>
+            <p>A real-time content recommendation algorithm that boosted client team productivity by 70%, surfacing the right content at the right moment.</p>
+            <ul class="card__tags"><li>Algorithms</li><li>Node.js</li><li>Real-time</li><li>PostgreSQL</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">🏢</span>
+              <h3>Multi-Tenant SaaS Platform</h3>
+            </div>
+            <p>Multi-tenant backend platforms serving 10+ concurrent client projects across e-commerce, fleet management, trading, billing, and voice AI — with standardized, reusable patterns.</p>
+            <ul class="card__tags"><li>Multi-tenant</li><li>RLS</li><li>Microservices</li><li>SaaS</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">🎙️</span>
+              <h3>AI Transcription &amp; Summarization</h3>
+            </div>
+            <p>Transcription and AI summarization pipelines using faster-whisper and privacy-respecting LLMs, with PII obfuscation to safely handle regulated client data.</p>
+            <ul class="card__tags"><li>faster-whisper</li><li>LLM</li><li>RAG</li><li>PII obfuscation</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">📈</span>
+              <h3>Futures Trading Platform</h3>
+            </div>
+            <p>Financial trading integrations over the CQG FIX protocol for a multi-client futures execution platform, including bracket order management and per-user strategy allocation.</p>
+            <ul class="card__tags"><li>FIX Protocol</li><li>CQG</li><li>WebSockets</li><li>Fintech</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">🛒</span>
+              <h3>E-commerce &amp; ERP Systems</h3>
+            </div>
+            <p>Medusa.js e-commerce backends with React storefronts, plus ERPNext (Frappe) custom apps — including bidirectional ClickUp ↔ ERPNext sync, billing dashboards, and payment flows.</p>
+            <ul class="card__tags"><li>Medusa.js</li><li>ERPNext</li><li>React</li><li>Stripe</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">🔗</span>
+              <h3>Data Migration &amp; ETL</h3>
+            </div>
+            <p>Migration pipelines consolidating SQL and NoSQL stores into PostgreSQL, plus GraphQL-based ETL integrating CRMs and external APIs with complex data matching for internal algorithms.</p>
+            <ul class="card__tags"><li>PostgreSQL</li><li>GraphQL</li><li>ETL</li><li>Data Migration</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__icon">📡</span>
+              <h3>Observability &amp; CI/CD</h3>
+            </div>
+            <p>An observability stack with OpenTelemetry, structured logging, and Infisical-managed secrets, paired with automated CI/CD (N8N, GitHub Actions) that cut manual deployment effort by 50%.</p>
+            <ul class="card__tags"><li>OpenTelemetry</li><li>Kubernetes</li><li>GitHub Actions</li><li>N8N</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section__label reveal">04 — Skills</p>
+        <h2 class="section__title reveal">Tools of the trade.</h2>
+        <div class="skills">
+          <div class="skills__group reveal">
+            <h3>Languages &amp; Runtimes</h3>
+            <ul><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>C#</li><li>SQL</li><li>Bash</li><li>Node.js</li><li>Bun</li><li>Deno</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul><li>ElysiaJS</li><li>Express</li><li>React</li><li>Vue.js</li><li>Next.js</li><li>GraphQL (Apollo)</li><li>ASP.NET</li><li>FastAPI</li><li>Frappe/ERPNext</li><li>Medusa.js</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Databases &amp; ORMs</h3>
+            <ul><li>PostgreSQL</li><li>MariaDB/MySQL</li><li>MongoDB</li><li>Redis</li><li>SQLite</li><li>Drizzle ORM</li><li>Prisma</li><li>TypeORM</li><li>Mongoose</li><li>TypeBox</li><li>RLS</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>APIs &amp; Integrations</h3>
+            <ul><li>REST</li><li>GraphQL</li><li>WebSockets</li><li>FIX Protocol (CQG)</li><li>Stripe</li><li>ClickUp API</li><li>Slack Webhooks</li><li>OAuth2</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>AI &amp; Automation</h3>
+            <ul><li>Claude Code</li><li>Claude API</li><li>OpenAI API</li><li>faster-whisper</li><li>LLM orchestration</li><li>Prompt engineering</li><li>Agent pipelines</li><li>RAG</li><li>N8N</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>DevOps &amp; Cloud</h3>
+            <ul><li>Kubernetes</li><li>Docker</li><li>Docker Compose</li><li>GitHub Actions</li><li>CI/CD</li><li>Linux</li><li>Nginx</li><li>Shell scripting</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Auth, Security &amp; Observability</h3>
+            <ul><li>Ory Kratos</li><li>JWT</li><li>Session auth</li><li>OAuth2</li><li>Infisical</li><li>PII obfuscation</li><li>OpenTelemetry</li><li>Distributed tracing</li><li>Grafana</li></ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Architecture &amp; Methods</h3>
+            <ul><li>Microservices</li><li>Multi-tenant SaaS</li><li>Event-driven</li><li>ETL pipelines</li><li>Functional programming</li><li>Agile/Scrum</li><li>TDD</li><li>Code review</li><li>Trunk-based dev</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact reveal">
+        <p class="section__label">05 — Contact</p>
+        <h2 class="contact__title">Let's build something <span class="accent">reliable</span>.</h2>
+        <p class="contact__text">
+          Open to backend engineering and technical leadership opportunities.
+          The fastest way to reach me is email.
+        </p>
+        <a href="mailto:leacharara@hotmail.com" class="contact__email">leacharara@hotmail.com</a>
+        <div class="contact__links">
+          <a href="mailto:leacharara@hotmail.com" class="btn btn--ghost">Email</a>
+          <a href="https://www.linkedin.com/in/leacharara" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+          <a href="https://github.com/LeaCharara" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Léa Charara</span>
+      <span>Designed &amp; built in Montréal</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

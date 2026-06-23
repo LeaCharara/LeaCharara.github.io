@@ -1,0 +1,8 @@
+# Do not publish the source CV — it contains private contact details
+CV_LEA_2026.pdf
+*.pdf
+
+# OS / editor cruft
+.DS_Store
+.claude/
+.playwright-mcp/
