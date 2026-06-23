@@ -1,6 +1,6 @@
-# Léa Charara — Portfolio
+# Léa Charara · Portfolio
 
-A static personal portfolio website. Built with plain HTML, CSS, and JavaScript —
+A static personal portfolio website. Built with plain HTML, CSS, and JavaScript:
 no framework, no build step, no dependencies.
 
 ## Run locally
@@ -22,4 +22,4 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Hosted on **GitHub Pages** — any push to `main` is published automatically.
+Hosted on **GitHub Pages**. Any push to `main` is published automatically.
